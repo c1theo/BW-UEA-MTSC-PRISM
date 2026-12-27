@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BW-UEA-MTSC-PRISM in academic or industrial work, please cite this software and preprint."
+title: "BW-UEA-MTSC-PRISM: Native C++20/OpenMP Cross-Channel MultiRocket, Riemannian Log-Euclidean SPD Manifold Geometry, Strictly Nested Elastic DTW, and Multivariate InceptionTime-SE Across 20 Official UEA 2018 Benchmarks"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-27"
+version: "1.0.0"
+license: "CC-BY-4.0"
+url: "https://bespokeworks.ai"
